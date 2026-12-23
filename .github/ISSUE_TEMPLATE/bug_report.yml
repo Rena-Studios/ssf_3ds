@@ -1,0 +1,61 @@
+name: Bug report
+description: Something doesn't work or doesn't play like the original
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version and build
+      description: Shown on the bottom screen of the title and in Options > About (for example "v1.0.0 (830fc32)")
+    validations:
+      required: true
+  - type: dropdown
+    id: console
+    attributes:
+      label: Console
+      options:
+        - Old 3DS / 3DS XL
+        - Old 2DS
+        - New 3DS / New 3DS XL
+        - New 2DS XL
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Installed as
+      options:
+        - .cia (FBI)
+        - .3dsx (Homebrew Launcher)
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Mode, stage, characters or menu (for example "Adventure, level 3, with Kirby")
+    validations:
+      required: true
+  - type: dropdown
+    id: players
+    attributes:
+      label: Players
+      options:
+        - One console
+        - Local Play
+        - Online Play, same Wi-Fi
+        - Online Play, over the internet
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what happened, and what you expected (what the original game does)
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: A photo of the screen helps a lot. For Online Play, add the message shown and the "Internet:" line of the host (hide the addresses)

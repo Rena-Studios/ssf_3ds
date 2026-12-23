@@ -1,0 +1,4 @@
+--atlas -f rgba8888 -z auto
+levels/targetart_1_00.png
+levels/targetart_1_01.png
+levels/targetart_1_02.png

@@ -1,0 +1,8 @@
+build/
+romfs/gfx/
+*.3dsx
+*.elf
+*.smdh
+*.cia
+*.map
+__pycache__/

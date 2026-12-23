@@ -1,0 +1,7 @@
+--atlas -f rgba8888 -z auto
+stages/whispywoods_pic0.png
+stages/whispywoods_back.png
+stages/whispywoods_player1.png
+stages/whispywoods_player2.png
+stages/whispywoods_player3.png
+stages/whispywoods_player4.png

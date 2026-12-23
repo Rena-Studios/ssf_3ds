@@ -1,0 +1,8 @@
+--atlas -f rgba8888 -z auto
+stages/hyrule_pic00.png
+stages/hyrule_pic01.png
+stages/hyrule_back.png
+stages/hyrule_player1.png
+stages/hyrule_player2.png
+stages/hyrule_player3.png
+stages/hyrule_player4.png

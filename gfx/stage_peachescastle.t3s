@@ -1,0 +1,5 @@
+--atlas -f rgba8888 -z auto
+stages/peachescastle_pic0.png
+stages/peachescastle_pic1.png
+stages/peachescastle_pic2.png
+stages/peachescastle_pic3.png

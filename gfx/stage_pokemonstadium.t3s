@@ -1,0 +1,7 @@
+--atlas -f rgba8888 -z auto
+stages/pokemonstadium_pic0.png
+stages/pokemonstadium_back.png
+stages/pokemonstadium_player1.png
+stages/pokemonstadium_player2.png
+stages/pokemonstadium_player3.png
+stages/pokemonstadium_player4.png

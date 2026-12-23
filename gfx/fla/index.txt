@@ -1,0 +1,72 @@
+# Bitmaps of SuperSmashFlash.fla (Media N -> library name, size), decoded by tools/fla/flabmp.py
+Media_2.png	blade7	500x500
+Media_7.png	ani_4goomba3	33x24
+Media_8.png	Bitmap 60	33x24
+Media_9.png	backgroundstuff	730x1100
+Media_23.png	bladeV2	550x600
+Media_34.png	bladehurtgif	37x38
+Media_36.png	semisax	800x800
+Media_39.png	emoticons	316x530
+Media_40.png	ssbmcard	541x421
+Media_223.png	emoticons	316x530
+Media_296.png	xander_mario_sheet	435x680
+Media_302.png	fireballpic	8x8
+Media_312.png	olderlink	800x1000
+Media_323.png	captfalcon	775x767
+Media_324.png	sheik	474x594
+Media_326.png	zeldassb	413x570
+Media_327.png	kirbysskirby	541x1541
+Media_329.png	fox7wt	840x800
+Media_330.png	mmx2-mm	732x930
+Media_331.png	BattleSonic	746x1313
+Media_332.png	tailsbattle2	1100x1000
+Media_333.png	BattleKnuckles	203x3688
+Media_334.png	semipika	630x950
+Media_335.png	xander_luigi_sheet	438x973
+Media_336.png	jiggle	576x272
+Media_339.png	cloud	529x612
+Media_340.png	crono	719x818
+Media_341.png	naruto	917x910
+Media_342.png	shadowbattle	750x859
+Media_343.png	SuperSonicFinalGIF	583x1529
+Media_344.png	x3zero8nv	920x922
+Media_345.png	younglink	567x759
+Media_346.png	inuyasharip	421x334
+Media_347.png	gamewatch25ra	530x659
+Media_348.png	mewtwo2	703x989
+Media_349.png	mr-incredible	703x1204
+Media_350.png	blue	550x400
+Media_351.png	Lloydnd3	537x1183
+Media_352.png	nd3lloyd4hw	934x778
+Media_555.png	Nint_SSBM_finaldest	988x852
+Media_557.png	hyrulecastle	521x624
+Media_559.png	mariosky	652x1467
+Media_560.png	peachescastle	646x517
+Media_561.png	mlbattlefield	480x334
+Media_562.png	subcon	640x486
+Media_563.png	PRBStage4	475x300
+Media_564.png	whispywhoods	584x1680
+Media_565.png	emeral2	508x500
+Media_566.png	kirbyhubroom	448x465
+Media_568.png	zinssbm	397x600
+Media_572.png	boom123	389x280
+Media_586.png	smwworld1	5120x432
+Media_587.png	smwworld1background	686x432
+Media_590.png	flashtxt	104x46
+Media_591.png	smashtxt	250x62
+Media_592.png	Bitmap 592	324x216
+Media_593.png	Bitmap 593	286x234
+Media_594.png	ani_smwkoopatroopared	16x27
+Media_595.png	Bitmap 595	16x27
+Media_597.png	redshell	16x16
+Media_598.png	ani_4ccrun	26x27
+Media_599.png	Bitmap 599	26x27
+Media_602.png	ani_smwgoomba	16x16
+Media_603.png	Bitmap 603	16x16
+Media_604.png	floatingisland	1236x4000
+Media_605.png	warbad	596x459
+Media_607.png	MasterHand1_JDavis	255x464
+Media_608.png	MasterHand2	221x66
+Media_609.png	MasterHand3	158x41
+Media_619.png	allstarstage	596x150
+Media_620.png	playablemetaknightyx1	618x923

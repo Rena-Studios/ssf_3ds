@@ -1,0 +1,333 @@
+# Sounds of SuperSmashFlash.fla: Media N, library name, how it is stored, bytes, the file it was imported from
+# (most of these files are in assets/Audio)
+Media 10	1Jump	pcm	12649	.\Jump.wav
+Media 12	4slash2	mp3	10054	..\..\Super Mario\Gifs and Music\Mario Sound Collection\Punching Sound Effects\slash1.mp3
+Media 22	3sonicshootout	mp3	47301	..\..\Super Mario\Gifs and Music\Sprites\Sega\Sounds\SonictheHedgehog\sonicshootout.mp3
+Media 25	5stop	pcm	11868	..\..\Super Mario\Gifs and Music\Sprites\Sega\Sounds\SonictheHedgehog\stop.wav
+Media 33	2slash1	pcm	15062	..\..\Super Mario\Episode 3\Sounds\swordjab.mp3
+Media 35	timebeep	mp3	12709	.\timebeep.mp3
+Media 37	death	pcm	428544	..\..\..\..\..\Desktop\Finished Sounds\Others\death.mp3
+Media 128	4machinegun	pcm	19424	.\machinegun.wav
+Media 129	machgun2	pcm	70782	.\machgun2.wav
+Media 130	1samusjump	pcm	437760	..\..\..\..\..\Desktop\Sounds\Samus\samusjump.mp3
+Media 133	3samusroll	pcm	105984	..\..\..\..\..\Desktop\Sounds\Samus\samusroll.mp3
+Media 135	5samusturn	pcm	87552	..\..\..\..\..\Desktop\Sounds\Samus\samusturn.mp3
+Media 138	punch2	mp3	9477	..\..\Super Mario\Gifs and Music\Mario Sound Collection\Punching Sound Effects\punch2.mp3
+Media 139	punch3	mp3	9354	..\..\Super Mario\Gifs and Music\Mario Sound Collection\Punching Sound Effects\punch3.mp3
+Media 140	punch5	mp3	7939	..\..\Super Mario\Gifs and Music\Mario Sound Collection\Punching Sound Effects\punch1.mp3
+Media 141	6lightslash	mp3	10719	..\..\..\..\..\Desktop\Finished Sounds\Characters\Blade\6lightslash.mp3
+Media 142	6machinegun	pcm	19424	.\machinegun.wav
+Media 143	7machinegun	pcm	19424	.\machinegun.wav
+Media 144	7slash2	mp3	10054	..\..\Super Mario\Gifs and Music\Mario Sound Collection\Punching Sound Effects\slash1.mp3
+Media 230	crowd_risky	pcm	174080	.\Audio\Finished Sounds\Crowd\crowd_risky.wav
+Media 231	crowd_cheer	pcm	808960	.\Audio\Finished Sounds\Crowd\crowd_cheer.wav
+Media 232	crowd_boo	pcm	391168	.\Audio\Finished Sounds\Crowd\crowd_boo.wav
+Media 234	UIScrollBar	empty	0	
+Media 235	2blaster	mp3	28240	.\Audio\Finished Sounds\Characters\Samus\blaster.mp3
+Media 236	continuemusic	mp3	118283	.\Audio\Finished Sounds\Music\continuemusic.mp3
+Media 237	gameovermusic	pcm	728140	.\Audio\Finished Sounds\Music\gameovermusic.mp3
+Media 240	54 - Final Destination	pcm	14834496	.\Audio\Finished Sounds\Music\54 - Final Destination.mp3
+Media 241	56 - Menu 1	mp3	1346266	.\Audio\Finished Sounds\Music\56 - Menu 1.mp3
+Media 242	57 - Menu 2	pcm	9864248	.\Audio\Finished Sounds\Music\57 - Menu 2.mp3
+Media 243	59 - Targets!	pcm	6193152	.\Audio\Finished Sounds\Music\59 - Targets!.mp3
+Media 244	62 - All-Star	pcm	4208160	.\Audio\Finished Sounds\Music\62 - All-Star.mp3
+Media 246	Narrator_allstar	mp3	25290	.\Audio\Finished Sounds\Narrator\Narrator_allstar.mp3
+Media 247	Narrator_choosecharacter	mp3	40463	.\Audio\Finished Sounds\Narrator\Narrator_choosecharacter.mp3
+Media 248	Narrator_compdefeat	mp3	42710	.\Audio\Finished Sounds\Narrator\Narrator_compdefeat.mp3
+Media 249	Narrator_complete	mp3	25290	.\Audio\Finished Sounds\Narrator\Narrator_complete.mp3
+Media 250	Narrator_congrats	mp3	35967	.\Audio\Finished Sounds\Narrator\Narrator_congrats.mp3
+Media 251	Narrator_continue	mp3	32033	.\Audio\Finished Sounds\Narrator\Narrator_continue.mp3
+Media 252	Narrator_failure	mp3	30347	.\Audio\Finished Sounds\Narrator\Narrator_failure.mp3
+Media 254	Narrator_gameover	mp3	27537	.\Audio\Finished Sounds\Narrator\Narrator_gameover.mp3
+Media 255	Narrator_go	mp3	18790	.\Audio\Finished Sounds\Narrator\Narrator_go.mp3
+Media 256	Narrator_howtoplay	mp3	29785	.\Audio\Finished Sounds\Narrator\Narrator_howtoplay.mp3
+Media 257	Narrator_melee	mp3	20794	.\Audio\Finished Sounds\Narrator\Narrator_melee.mp3
+Media 258	Narrator_newrecord	mp3	25290	.\Audio\Finished Sounds\Narrator\Narrator_newrecord.mp3
+Media 259	Narrator_p1defeat	mp3	39901	.\Audio\Finished Sounds\Narrator\Narrator_p1defeat.mp3
+Media 260	Narrator_p2defeat	mp3	39901	.\Audio\Finished Sounds\Narrator\Narrator_p2defeat.mp3
+Media 261	Narrator_race	mp3	35405	.\Audio\Finished Sounds\Narrator\Narrator_race.mp3
+Media 262	Narrator_team	mp3	30909	.\Audio\Finished Sounds\Narrator\Narrator_team.mp3
+Media 263	Narrator_team1	mp3	26414	.\Audio\Finished Sounds\Narrator\Narrator_team1.mp3
+Media 264	Narrator_team2	mp3	30909	.\Audio\Finished Sounds\Narrator\Narrator_team2.mp3
+Media 265	Narrator_training	mp3	16945	.\Audio\Finished Sounds\Narrator\Narrator_training.mp3
+Media 266	Narrator_versus	mp3	28661	.\Audio\Finished Sounds\Narrator\Narrator_versus.mp3
+Media 267	Narrator_winneris	mp3	34281	.\Audio\Finished Sounds\Narrator\Narrator_winneris.mp3
+Media 268	select_blade	mp3	13488	.\Audio\Finished Sounds\Narrator\select_blade.mp3
+Media 269	select_blue	pcm	43776	.\Audio\Finished Sounds\Narrator\select_blue.mp3
+Media 270	select_captainfalcon	mp3	21356	.\Audio\Finished Sounds\Narrator\select_captainfalcon.mp3
+Media 271	select_cloud	mp3	14612	.\Audio\Finished Sounds\Narrator\select_cloud.mp3
+Media 272	select_crono	mp3	14050	.\Audio\Finished Sounds\Narrator\select_crono.mp3
+Media 273	select_fox	mp3	12365	.\Audio\Finished Sounds\Narrator\select_fox.mp3
+Media 274	select_inuyasha	pcm	80640	.\Audio\Finished Sounds\Narrator\select_inuyasha.mp3
+Media 275	select_jigglypuff	mp3	20794	.\Audio\Finished Sounds\Narrator\select_jigglypuff.mp3
+Media 276	select_kirby	mp3	15736	.\Audio\Finished Sounds\Narrator\select_kirby.mp3
+Media 277	select_knuckles	mp3	17984	.\Audio\Finished Sounds\Narrator\select_knuckles.mp3
+Media 278	select_link	mp3	10679	.\Audio\Finished Sounds\Narrator\select_link.mp3
+Media 279	select_lloyd	pcm	55296	.\Audio\Finished Sounds\Narrator\select_lloyd.mp3
+Media 280	select_luigi	mp3	16298	.\Audio\Finished Sounds\Narrator\select_luigi.mp3
+Media 281	select_mario	mp3	17984	.\Audio\Finished Sounds\Narrator\select_mario.mp3
+Media 282	select_megaman	mp3	17422	.\Audio\Finished Sounds\Narrator\select_megaman.mp3
+Media 283	select_mewtwo	pcm	85248	.\Audio\Finished Sounds\Narrator\select_mewtwo.mp3
+Media 284	select_mrgame	pcm	133632	.\Audio\Finished Sounds\Narrator\select_mrgame.mp3
+Media 285	select_mrincredible	pcm	117504	.\Audio\Finished Sounds\Narrator\select_mrincredible.mp3
+Media 286	select_naruto	pcm	76032	.\Audio\Finished Sounds\Narrator\select_naruto.mp3
+Media 287	select_pikachu	mp3	17984	.\Audio\Finished Sounds\Narrator\select_pikachu.mp3
+Media 288	select_samus	mp3	18546	.\Audio\Finished Sounds\Narrator\select_samus.mp3
+Media 289	select_shadow	pcm	71424	.\Audio\Finished Sounds\Narrator\select_shadow.mp3
+Media 290	select_sheik	mp3	12927	.\Audio\Finished Sounds\Narrator\select_sheik.mp3
+Media 291	select_sonic	mp3	19108	.\Audio\Finished Sounds\Narrator\select_sonic.mp3
+Media 292	select_supersonic	pcm	108288	.\Audio\Finished Sounds\Narrator\select_supersonic.mp3
+Media 293	select_tails	mp3	15736	.\Audio\Finished Sounds\Narrator\select_tails.mp3
+Media 294	select_younglink	pcm	80640	.\Audio\Finished Sounds\Narrator\select_younglink.mp3
+Media 295	select_zelda	mp3	16298	.\Audio\Finished Sounds\Narrator\select_zelda.mp3
+Media 303	mario2	pcm	126152	.\Audio\Finished Sounds\Characters\Mario\mario2.wav
+Media 304	mario3	pcm	10404	.\Audio\Finished Sounds\Characters\Mario\mario3.WAV
+Media 305	mario1	pcm	98824	.\Audio\Finished Sounds\Characters\Mario\mario1.wav
+Media 306	mario4	pcm	9582	.\Audio\Finished Sounds\Characters\Mario\mario4.WAV
+Media 307	mario5	pcm	11226	.\Audio\Finished Sounds\Characters\Mario\mario5.WAV
+Media 308	mario7	pcm	47680	.\Audio\Finished Sounds\Characters\Mario\mario7.WAV
+Media 309	mario6	pcm	29024	.\Audio\Finished Sounds\Characters\Mario\mario6.WAV
+Media 310	Narrator_game	pcm	94464	.\Audio\Finished Sounds\Narrator\Narrator_game.mp3
+Media 313	boomer	pcm	13864	.\Audio\Finished Sounds\Characters\Link\boomer.wav
+Media 314	link5	pcm	92160	.\Audio\Finished Sounds\Characters\Link\link5.wav
+Media 315	link4	pcm	251904	.\Audio\Finished Sounds\Characters\Link\link4.wav
+Media 316	link3	pcm	180224	.\Audio\Finished Sounds\Characters\Link\link3.wav
+Media 317	link7	pcm	272384	.\Audio\Finished Sounds\Characters\Link\link7.wav
+Media 318	link6	pcm	147456	.\Audio\Finished Sounds\Characters\Link\link6.wav
+Media 319	link1	pcm	98304	.\Audio\Finished Sounds\Characters\Link\link1.wav
+Media 320	link2	pcm	176128	.\Audio\Finished Sounds\Characters\Link\link2.wav
+Media 322	Narrator_ready	pcm	87552	.\Audio\Finished Sounds\Narrator\Narrator_ready.mp3
+Media 353	punch4	pcm	40960	.\Audio\Finished Sounds\Others\punch4.wav
+Media 354	punch1	pcm	113184	.\Audio\Finished Sounds\Others\punch1.wav
+Media 355	blue1	pcm	12649	.\Audio\Finished Sounds\Characters\Blue\blue1.wav
+Media 356	blue2	pcm	441000	.\Audio\Finished Sounds\Characters\Blue\blue2.wav
+Media 357	blue3	pcm	134484	.\Audio\Finished Sounds\Characters\Blue\blue3.wav
+Media 358	blue4	pcm	115200	.\Audio\Finished Sounds\Characters\Blue\blue4.wav
+Media 359	blue5	pcm	11868	.\Audio\Finished Sounds\Characters\Blue\blue5.wav
+Media 360	blue6	pcm	69120	.\Audio\Finished Sounds\Characters\Blue\blue6.wav
+Media 361	blue7	pcm	69120	.\Audio\Finished Sounds\Characters\Blue\blue7.wav
+Media 362	captainfalcon1	pcm	64512	.\Audio\Finished Sounds\Characters\Captain Falcon\captainfalcon1.wav
+Media 363	captainfalcon2	pcm	173908	.\Audio\Finished Sounds\Characters\Captain Falcon\captainfalcon2.wav
+Media 364	captainfalcon3	pcm	207360	.\Audio\Finished Sounds\Characters\Captain Falcon\captainfalcon3.wav
+Media 365	captainfalcon4	pcm	152064	.\Audio\Finished Sounds\Characters\Captain Falcon\captainfalcon4.wav
+Media 366	captainfalcon5	pcm	59904	.\Audio\Finished Sounds\Characters\Captain Falcon\captainfalcon5.wav
+Media 367	captainfalcon6	pcm	138240	.\Audio\Finished Sounds\Characters\Captain Falcon\captainfalcon6.wav
+Media 368	captainfalcon7	pcm	69632	.\Audio\Finished Sounds\Characters\Captain Falcon\captainfalcon7.wav
+Media 369	captainfalcon(punch)	pcm	225792	.\Audio\Finished Sounds\Characters\Captain Falcon\captainfalcon(punch).wav
+Media 370	cloud1	pcm	55296	.\Audio\Finished Sounds\Characters\Cloud\cloud1.wav
+Media 371	cloud2	pcm	146036	.\Audio\Finished Sounds\Characters\Cloud\cloud2.wav
+Media 372	cloud3	pcm	212992	.\Audio\Finished Sounds\Characters\Cloud\cloud3.wav
+Media 373	cloud4	pcm	134260	.\Audio\Finished Sounds\Characters\Cloud\cloud4.wav
+Media 374	cloud5	pcm	74088	.\Audio\Finished Sounds\Characters\Cloud\cloud5.wav
+Media 375	cloud6	pcm	49392	.\Audio\Finished Sounds\Characters\Cloud\cloud6.wav
+Media 376	cloud7	pcm	122880	.\Audio\Finished Sounds\Characters\Cloud\cloud7.wav
+Media 377	crono1	pcm	35436	.\Audio\Finished Sounds\Characters\Crono\crono1.wav
+Media 378	crono2	pcm	94208	.\Audio\Finished Sounds\Characters\Crono\crono2.wav
+Media 379	crono3	pcm	157696	.\Audio\Finished Sounds\Characters\Crono\crono3.wav
+Media 380	crono4	pcm	81920	.\Audio\Finished Sounds\Characters\Crono\crono4.wav
+Media 381	crono5	pcm	47288	.\Audio\Finished Sounds\Characters\Crono\crono5.wav
+Media 382	crono6	pcm	112640	.\Audio\Finished Sounds\Characters\Crono\crono6.wav
+Media 383	crono7	pcm	124928	.\Audio\Finished Sounds\Characters\Crono\crono7.wav
+Media 384	fox1	pcm	40960	.\Audio\Finished Sounds\Characters\Fox\fox1.wav
+Media 385	fox2	pcm	112820	.\Audio\Finished Sounds\Characters\Fox\fox2.wav
+Media 386	fox3	pcm	92160	.\Audio\Finished Sounds\Characters\Fox\fox3.wav
+Media 387	fox4	pcm	151692	.\Audio\Finished Sounds\Characters\Fox\fox4.wav
+Media 388	fox5	pcm	45056	.\Audio\Finished Sounds\Characters\Fox\fox5.wav
+Media 389	fox6	pcm	63488	.\Audio\Finished Sounds\Characters\Fox\fox6.wav
+Media 390	fox7	pcm	165888	.\Audio\Finished Sounds\Characters\Fox\fox7.wav
+Media 391	gameandwatch1	pcm	32768	.\Audio\Finished Sounds\Characters\Game and Watch\gameandwatch1.wav
+Media 392	gameandwatch2	pcm	71680	.\Audio\Finished Sounds\Characters\Game and Watch\gameandwatch2.wav
+Media 393	gameandwatch3	pcm	30720	.\Audio\Finished Sounds\Characters\Game and Watch\gameandwatch3.wav
+Media 394	gameandwatch4	pcm	135168	.\Audio\Finished Sounds\Characters\Game and Watch\gameandwatch4.wav
+Media 395	gameandwatch5	pcm	34816	.\Audio\Finished Sounds\Characters\Game and Watch\gameandwatch5.wav
+Media 396	gameandwatch6	pcm	81920	.\Audio\Finished Sounds\Characters\Game and Watch\gameandwatch6.wav
+Media 397	gameandwatch7	pcm	92160	.\Audio\Finished Sounds\Characters\Game and Watch\gameandwatch7.wav
+Media 398	gameandwatch(walk)	pcm	18432	.\Audio\Finished Sounds\Characters\Game and Watch\gameandwatch(walk).wav
+Media 399	jigglypuff1	pcm	40960	.\Audio\Finished Sounds\Characters\Jigglypuff\jigglypuff1.wav
+Media 400	jigglypuff2	pcm	40960	.\Audio\Finished Sounds\Characters\Jigglypuff\jigglypuff2.wav
+Media 401	jigglypuff3	pcm	155648	.\Audio\Finished Sounds\Characters\Jigglypuff\jigglypuff3.wav
+Media 402	jigglypuff4	pcm	59392	.\Audio\Finished Sounds\Characters\Jigglypuff\jigglypuff4.wav
+Media 403	jigglypuff5	pcm	79872	.\Audio\Finished Sounds\Characters\Jigglypuff\jigglypuff5.wav
+Media 404	jigglypuff6	pcm	49152	.\Audio\Finished Sounds\Characters\Jigglypuff\jigglypuff6.wav
+Media 405	jigglypuff7	pcm	45056	.\Audio\Finished Sounds\Characters\Jigglypuff\jigglypuff7.wav
+Media 406	kirby1	pcm	106496	.\Audio\Finished Sounds\Characters\Kirby\kirby1.wav
+Media 407	kirby2	pcm	370688	.\Audio\Finished Sounds\Characters\Kirby\kirby2.wav
+Media 408	kirby3	pcm	75776	.\Audio\Finished Sounds\Characters\Kirby\kirby3.wav
+Media 409	kirby4	pcm	67584	.\Audio\Finished Sounds\Characters\Kirby\kirby4.wav
+Media 410	kirby5	pcm	83968	.\Audio\Finished Sounds\Characters\Kirby\kirby5.wav
+Media 411	kirby6	pcm	81920	.\Audio\Finished Sounds\Characters\Kirby\kirby6.wav
+Media 412	kirby7	pcm	118784	.\Audio\Finished Sounds\Characters\Kirby\kirby7.wav
+Media 413	knuckles1	pcm	12649	.\Audio\Finished Sounds\Characters\Knuckles\knuckles1.wav
+Media 414	knuckles2	pcm	106496	.\Audio\Finished Sounds\Characters\Knuckles\knuckles2.wav
+Media 415	knuckles3	pcm	395264	.\Audio\Finished Sounds\Characters\Knuckles\knuckles3.wav
+Media 416	knuckles4	pcm	112640	.\Audio\Finished Sounds\Characters\Knuckles\knuckles4.wav
+Media 417	knuckles5	pcm	11868	.\Audio\Finished Sounds\Characters\Knuckles\knuckles5.wav
+Media 418	knuckles6	pcm	94208	.\Audio\Finished Sounds\Characters\Knuckles\knuckles6.wav
+Media 419	knuckles7	pcm	112640	.\Audio\Finished Sounds\Characters\Knuckles\knuckles7.wav
+Media 420	lloyd1	pcm	61440	.\Audio\Finished Sounds\Characters\Lloyd\lloyd1.wav
+Media 421	lloyd2	pcm	303796	.\Audio\Finished Sounds\Characters\Lloyd\lloyd2.wav
+Media 422	lloyd3	pcm	225792	.\Audio\Finished Sounds\Characters\Lloyd\lloyd3.wav
+Media 423	lloyd4	pcm	137204	.\Audio\Finished Sounds\Characters\Lloyd\lloyd4.wav
+Media 424	lloyd5	pcm	77860	.\Audio\Finished Sounds\Characters\Lloyd\lloyd5.wav
+Media 425	lloyd6	pcm	159892	.\Audio\Finished Sounds\Characters\Lloyd\lloyd6.wav
+Media 426	lloyd7	pcm	225280	.\Audio\Finished Sounds\Characters\Lloyd\lloyd7.wav
+Media 427	luigi1	pcm	98824	.\Audio\Finished Sounds\Characters\Luigi\luigi1.wav
+Media 428	luigi2	pcm	59392	.\Audio\Finished Sounds\Characters\Luigi\luigi2.wav
+Media 429	luigi3	pcm	174080	.\Audio\Finished Sounds\Characters\Luigi\luigi3.wav
+Media 430	luigi4	pcm	65536	.\Audio\Finished Sounds\Characters\Luigi\luigi4.wav
+Media 431	luigi5	pcm	57344	.\Audio\Finished Sounds\Characters\Luigi\luigi5.wav
+Media 432	luigi6	pcm	111132	.\Audio\Finished Sounds\Characters\Luigi\luigi6.wav
+Media 433	luigi7	pcm	137216	.\Audio\Finished Sounds\Characters\Luigi\luigi7.wav
+Media 434	megaman1	pcm	74088	.\Audio\Finished Sounds\Characters\Megaman\megaman1.wav
+Media 435	megaman2	pcm	97692	.\Audio\Finished Sounds\Characters\Megaman\megaman2.wav
+Media 436	megaman3	pcm	47588	.\Audio\Finished Sounds\Characters\Megaman\megaman3.wav
+Media 437	megaman4	pcm	188416	.\Audio\Finished Sounds\Characters\Megaman\megaman4.wav
+Media 438	megaman5	pcm	131072	.\Audio\Finished Sounds\Characters\Megaman\megaman5.wav
+Media 439	megaman6	pcm	188416	.\Audio\Finished Sounds\Characters\Megaman\megaman6.wav
+Media 440	megaman7	pcm	188416	.\Audio\Finished Sounds\Characters\Megaman\megaman7.wav
+Media 448	mewtwo1	pcm	92160	.\Audio\Finished Sounds\Characters\Mewtwo\mewtwo1.wav
+Media 449	mewtwo2	pcm	53248	.\Audio\Finished Sounds\Characters\Mewtwo\mewtwo2.wav
+Media 450	mewtwo3	pcm	253952	.\Audio\Finished Sounds\Characters\Mewtwo\mewtwo3.wav
+Media 451	mewtwo4	pcm	139264	.\Audio\Finished Sounds\Characters\Mewtwo\mewtwo4.wav
+Media 452	mewtwo5	pcm	141312	.\Audio\Finished Sounds\Characters\Mewtwo\mewtwo5.wav
+Media 453	mewtwo6	pcm	229376	.\Audio\Finished Sounds\Characters\Mewtwo\mewtwo6.wav
+Media 454	mewtwo7	pcm	229376	.\Audio\Finished Sounds\Characters\Mewtwo\mewtwo7.wav
+Media 455	mewtwoblast	pcm	101580	.\Audio\Finished Sounds\Characters\Mewtwo\mewtwoblast.wav
+Media 456	mewtwoblast2	pcm	282624	.\Audio\Finished Sounds\Characters\Mewtwo\mewtwoblast2.wav
+Media 457	incredible1	pcm	89180	.\Audio\Finished Sounds\Characters\Mr. Incredible\incredible1.wav
+Media 458	incredible2	pcm	153436	.\Audio\Finished Sounds\Characters\Mr. Incredible\incredible2.wav
+Media 459	incredible3	pcm	204136	.\Audio\Finished Sounds\Characters\Mr. Incredible\incredible3.wav
+Media 460	incredible4	pcm	113060	.\Audio\Finished Sounds\Characters\Mr. Incredible\incredible4.wav
+Media 461	incredible5	pcm	86436	.\Audio\Finished Sounds\Characters\Mr. Incredible\incredible5.wav
+Media 462	incredible6	pcm	153688	.\Audio\Finished Sounds\Characters\Mr. Incredible\incredible6.wav
+Media 463	incredible7	pcm	153688	.\Audio\Finished Sounds\Characters\Mr. Incredible\incredible7.wav
+Media 464	naruto1	pcm	33792	.\Audio\Finished Sounds\Characters\Naruto\naruto1.wav
+Media 465	naruto2	pcm	42244	.\Audio\Finished Sounds\Characters\Naruto\naruto2.wav
+Media 466	naruto3	pcm	138440	.\Audio\Finished Sounds\Characters\Naruto\naruto3.wav
+Media 467	naruto4	pcm	114688	.\Audio\Finished Sounds\Characters\Naruto\naruto4.wav
+Media 468	naruto5	pcm	14336	.\Audio\Finished Sounds\Characters\Naruto\naruto5.wav
+Media 469	naruto6	pcm	75776	.\Audio\Finished Sounds\Characters\Naruto\naruto6.wav
+Media 470	naruto7	pcm	108544	.\Audio\Finished Sounds\Characters\Naruto\naruto7.wav
+Media 471	pikachu1	pcm	55296	.\Audio\Finished Sounds\Characters\Pikachu\pikachu1.wav
+Media 472	pikachu2	pcm	92160	.\Audio\Finished Sounds\Characters\Pikachu\pikachu2.wav
+Media 473	pikachu3	pcm	348160	.\Audio\Finished Sounds\Characters\Pikachu\pikachu3.wav
+Media 474	pikachu4	pcm	219136	.\Audio\Finished Sounds\Characters\Pikachu\pikachu4.wav
+Media 475	pikachu5	pcm	36864	.\Audio\Finished Sounds\Characters\Pikachu\pikachu5.wav
+Media 476	pikachu6	pcm	69632	.\Audio\Finished Sounds\Characters\Pikachu\pikachu6.wav
+Media 477	pikachu7	pcm	348160	.\Audio\Finished Sounds\Characters\Pikachu\pikachu7.wav
+Media 478	pikachu(shock)	pcm	141312	.\Audio\Finished Sounds\Characters\Pikachu\pikachu(shock).wav
+Media 479	shadow1	pcm	49392	.\Audio\Finished Sounds\Characters\Shadow\shadow1.wav
+Media 480	shadow2	pcm	122880	.\Audio\Finished Sounds\Characters\Shadow\shadow2.wav
+Media 481	shadow3	pcm	202752	.\Audio\Finished Sounds\Characters\Shadow\shadow3.wav
+Media 482	shadow4	pcm	131072	.\Audio\Finished Sounds\Characters\Shadow\shadow4.wav
+Media 483	shadow5	pcm	11868	.\Audio\Finished Sounds\Characters\Shadow\shadow5.wav
+Media 484	shadow6	pcm	74088	.\Audio\Finished Sounds\Characters\Shadow\shadow6.wav
+Media 485	shadow7	pcm	64576	.\Audio\Finished Sounds\Characters\Shadow\shadow7.wav
+Media 486	sheik1	pcm	28672	.\Audio\Finished Sounds\Characters\Sheik\sheik1.wav
+Media 487	sheik2	pcm	83968	.\Audio\Finished Sounds\Characters\Sheik\sheik2.wav
+Media 488	sheik3	pcm	294912	.\Audio\Finished Sounds\Characters\Sheik\sheik3.wav
+Media 489	sheik4	pcm	61440	.\Audio\Finished Sounds\Characters\Sheik\sheik4.wav
+Media 490	sheik5	pcm	71680	.\Audio\Finished Sounds\Characters\Sheik\sheik5.wav
+Media 491	sheik6	pcm	65536	.\Audio\Finished Sounds\Characters\Sheik\sheik6.wav
+Media 492	sheik7	pcm	47104	.\Audio\Finished Sounds\Characters\Sheik\sheik7.wav
+Media 493	sonic1	pcm	12649	.\Audio\Finished Sounds\Characters\Sonic\sonic1.wav
+Media 494	sonic2	pcm	26624	.\Audio\Finished Sounds\Characters\Sonic\sonic2.wav
+Media 495	sonic3	pcm	124612	.\Audio\Finished Sounds\Characters\Sonic\sonic3.wav
+Media 496	sonic4	pcm	145072	.\Audio\Finished Sounds\Characters\Sonic\sonic4.wav
+Media 497	sonic5	pcm	11868	.\Audio\Finished Sounds\Characters\Sonic\sonic5.wav
+Media 498	sonic6	pcm	94208	.\Audio\Finished Sounds\Characters\Sonic\sonic6.wav
+Media 499	sonic7	pcm	112640	.\Audio\Finished Sounds\Characters\Sonic\sonic7.wav
+Media 500	supersonic1	pcm	12649	.\Audio\Finished Sounds\Characters\Super Sonic\supersonic1.wav
+Media 501	supersonic2	pcm	93220	.\Audio\Finished Sounds\Characters\Super Sonic\supersonic2.wav
+Media 502	supersonic3	pcm	186368	.\Audio\Finished Sounds\Characters\Super Sonic\supersonic3.wav
+Media 503	supersonic4	pcm	137824	.\Audio\Finished Sounds\Characters\Super Sonic\supersonic4.wav
+Media 504	supersonic5	pcm	45056	.\Audio\Finished Sounds\Characters\Super Sonic\supersonic5.wav
+Media 505	supersonic6	pcm	148176	.\Audio\Finished Sounds\Characters\Super Sonic\supersonic6.wav
+Media 506	supersonic7	pcm	148176	.\Audio\Finished Sounds\Characters\Super Sonic\supersonic7.wav
+Media 507	tails1	pcm	120832	.\Audio\Finished Sounds\Characters\Tails\tails1.wav
+Media 508	tails2	pcm	112276	.\Audio\Finished Sounds\Characters\Tails\tails2.wav
+Media 509	tails3	pcm	231424	.\Audio\Finished Sounds\Characters\Tails\tails3.wav
+Media 510	tails4	pcm	145072	.\Audio\Finished Sounds\Characters\Tails\tails4.wav
+Media 511	tails5	pcm	11868	.\Audio\Finished Sounds\Characters\Tails\tails5.wav
+Media 512	tails6	pcm	112276	.\Audio\Finished Sounds\Characters\Tails\tails6.wav
+Media 513	tails7	pcm	112276	.\Audio\Finished Sounds\Characters\Tails\tails7.wav
+Media 514	younglink1	pcm	49152	.\Audio\Finished Sounds\Characters\Young Link\younglink1.wav
+Media 515	younglink2	pcm	63488	.\Audio\Finished Sounds\Characters\Young Link\younglink2.wav
+Media 516	younglink3	pcm	45056	.\Audio\Finished Sounds\Characters\Young Link\younglink3.wav
+Media 517	younglink4	pcm	129024	.\Audio\Finished Sounds\Characters\Young Link\younglink4.wav
+Media 518	younglink5	pcm	34816	.\Audio\Finished Sounds\Characters\Young Link\younglink5.wav
+Media 519	younglink6	pcm	112640	.\Audio\Finished Sounds\Characters\Young Link\younglink6.wav
+Media 520	younglink7	pcm	96256	.\Audio\Finished Sounds\Characters\Young Link\younglink7.wav
+Media 521	zelda1	pcm	51200	.\Audio\Finished Sounds\Characters\Zelda\zelda1.wav
+Media 522	zelda2	pcm	251904	.\Audio\Finished Sounds\Characters\Zelda\zelda2.wav
+Media 523	zelda3	pcm	294912	.\Audio\Finished Sounds\Characters\Zelda\zelda3.wav
+Media 524	zelda4	pcm	172032	.\Audio\Finished Sounds\Characters\Zelda\zelda4.wav
+Media 525	zelda5	pcm	38912	.\Audio\Finished Sounds\Characters\Zelda\zelda5.wav
+Media 526	zelda6	pcm	61440	.\Audio\Finished Sounds\Characters\Zelda\zelda6.wav
+Media 527	zelda7	pcm	61440	.\Audio\Finished Sounds\Characters\Zelda\zelda7.wav
+Media 528	zero1	pcm	24696	.\Audio\Finished Sounds\Characters\Zero\zero1.wav
+Media 529	zero2	pcm	105976	.\Audio\Finished Sounds\Characters\Zero\zero2.wav
+Media 530	zero2(shot)	pcm	129024	.\Audio\Finished Sounds\Characters\Zero\zero2(shot).wav
+Media 531	zero3	pcm	115436	.\Audio\Finished Sounds\Characters\Zero\zero3.wav
+Media 532	zero4	pcm	75372	.\Audio\Finished Sounds\Characters\Zero\zero4.wav
+Media 533	zero6	pcm	60288	.\Audio\Finished Sounds\Characters\Zero\zero6.wav
+Media 534	zero7	pcm	114220	.\Audio\Finished Sounds\Characters\Zero\zero7.wav
+Media 535	zero5	pcm	41956	.\Audio\Finished Sounds\Characters\Zero\zero5.wav
+Media 536	inuyasha1	pcm	23470	.\Audio\Finished Sounds\Characters\Inuyasha\inuyasha1.wav
+Media 537	inuyasha2	pcm	83448	.\Audio\Finished Sounds\Characters\Inuyasha\inuyasha2.wav
+Media 538	inuyasha3	pcm	136484	.\Audio\Finished Sounds\Characters\Inuyasha\inuyasha3.wav
+Media 539	inuyasha4	pcm	104684	.\Audio\Finished Sounds\Characters\Inuyasha\inuyasha4.wav
+Media 540	inuyasha5	pcm	35206	.\Audio\Finished Sounds\Characters\Inuyasha\inuyasha5.wav
+Media 541	inuyasha6	pcm	101704	.\Audio\Finished Sounds\Characters\Inuyasha\inuyasha6.wav
+Media 542	inuyasha7	pcm	85644	.\Audio\Finished Sounds\Characters\Inuyasha\inuyasha7.wav
+Media 543	select_zero	mp3	14050	.\Audio\Finished Sounds\Narrator\select_zero.mp3
+Media 544	Sonic_The_Hedgehog_2-Emerald_Hill_Zone	mp3	1121065	.\Audio\Finished Sounds\Music\Sonic_The_Hedgehog_2-Emerald_Hill_Zone.mp3
+Media 545	wingame1	pcm	428544	.\Audio\Finished Sounds\Others\wingame1.mp3
+Media 546	wingame2	mp3	110331	.\Audio\Finished Sounds\Others\wingame2.mp3
+Media 547	unlocked	pcm	235008	.\Audio\Finished Sounds\Others\unlocked.mp3
+Media 548	selectmenu	mp3	12923	.\Audio\Finished Sounds\Others\selectmenu.mp3
+Media 549	highlightmenu	pcm	18432	.\Audio\Finished Sounds\Others\highlightmenu.mp3
+Media 550	challenger	pcm	897484	.\Audio\Finished Sounds\Others\challenger.mp3
+Media 551	backmenu	pcm	46080	.\Audio\Finished Sounds\Others\backmenu.mp3
+Media 552	Pokemon_Medley	mp3	2131998	.\Audio\Finished Sounds\Music\Pokemon_Medley.mp3
+Media 553	GreenGreens	mp3	1652652	.\Audio\Finished Sounds\Music\GreenGreens.mp3
+Media 554	MarioSong	mp3	1548170	.\Audio\Finished Sounds\Music\MarioSong.mp3
+Media 556	Narrator_nocontest	mp3	34843	.\Audio\Finished Sounds\Narrator\Narrator_nocontest.mp3
+Media 558	07 - Temple	mp3	931868	.\Audio\Finished Sounds\Music\07 - Temple.mp3
+Media 567	targethit	pcm	124928	.\Audio\Finished Sounds\Others\targethit.wav
+Media 569	itempickup	pcm	38912	.\Audio\Finished Sounds\Others\itempickup.wav
+Media 570	itemthrow	pcm	59392	.\Audio\Finished Sounds\Others\itemthrow.wav
+Media 571	itemappear	pcm	40960	.\Audio\Finished Sounds\Others\itemappear.wav
+Media 573	pausegame	pcm	155648	.\Audio\Finished Sounds\Others\pausegame.wav
+Media 574	bombexplode	pcm	249856	.\Audio\Finished Sounds\Others\bombexplode.wav
+Media 575	healthgain	pcm	243712	.\Audio\Finished Sounds\Others\healthgain.wav
+Media 576	bombsetclick	pcm	47104	.\Audio\Finished Sounds\Others\bombsetclick.wav
+Media 577	Burly Brawl	mp3	1622640	.\Audio\Finished Sounds\Music\Burly Brawl.mp3
+Media 579	itemtoss	pcm	34816	.\Audio\Finished Sounds\Others\itemtoss.wav
+Media 580	bathit	pcm	233472	.\Audio\Finished Sounds\Others\bathit.wav
+Media 581	fanhit	pcm	65536	.\Audio\Finished Sounds\Others\fanhit.wav
+Media 582	flippersound	pcm	43008	.\Audio\Finished Sounds\Others\flipper.wav
+Media 583	fireburn	pcm	222264	.\Audio\Finished Sounds\Others\fireburn.wav
+Media 588	adventureintro	pcm	1138688	.\Audio\Finished Sounds\Others\adventureintro.wav
+Media 589	classicintro	pcm	485376	.\Audio\Finished Sounds\Others\classicintro.wav
+Media 600	shellhit	pcm	1116	..\..\Super Mario\Gifs and Music\Mario Sound Collection\Super Mario World\smw_kick.wav
+Media 601	smw_stomp	pcm	3825	..\..\Super Mario\Gifs and Music\Mario Sound Collection\Super Mario World\smw_stomp.wav
+Media 606	smw_1-up	pcm	4631	..\..\Super Mario\Gifs and Music\Mario Sound Collection\Super Mario World\smw_1-up.wav
+Media 611	masterhandshoot	pcm	155648	.\Audio\Finished Sounds\Master Hand\masterhandshoot.wav
+Media 612	masterhandsmash	pcm	215040	.\Audio\Finished Sounds\Master Hand\masterhandsmash.wav
+Media 613	crazyhandlaugh	pcm	926208	.\Audio\Finished Sounds\Master Hand\crazyhandlaugh.mp3
+Media 614	masterhandcrush	pcm	149504	.\Audio\Finished Sounds\Master Hand\masterhandcrush.wav
+Media 615	masterhanddead	pcm	1138176	.\Audio\Finished Sounds\Master Hand\masterhanddead.mp3
+Media 616	masterhandlaugh	mp3	117191	.\Audio\Finished Sounds\Master Hand\masterhandlaugh.mp3
+Media 617	masterhandpoke	pcm	70288	.\Audio\Finished Sounds\Master Hand\masterhandshakeoff.wav
+Media 618	endingmusic	mp3	191316	.\Audio\Finished Sounds\Music\endingmusic.mp3
+Media 621	metaknight1	pcm	47104	.\Audio\Finished Sounds\Characters\Kirby\Metaknight\metaknight1.wav
+Media 622	metaknight2	pcm	370688	.\Audio\Finished Sounds\Characters\Kirby\Metaknight\metaknight2.wav
+Media 623	metaknight4	pcm	206848	.\Audio\Finished Sounds\Characters\Kirby\Metaknight\metaknight4.wav
+Media 624	metaknight5	pcm	86016	.\Audio\Finished Sounds\Characters\Kirby\Metaknight\metaknight5.wav
+Media 625	metaknight6	pcm	167936	.\Audio\Finished Sounds\Characters\Kirby\Metaknight\metaknight6.wav
+Media 626	metaknight7	pcm	159744	.\Audio\Finished Sounds\Characters\Kirby\Metaknight\metaknight7.wav
+Media 627	metaknight3	pcm	108544	.\Audio\Finished Sounds\Characters\Kirby\Metaknight\metaknight3.wav
+Media 628	How to Play Music	mp3	457223	.\Audio\Finished Sounds\Music\How to Play Music.mp3
+Media 629	Thunder.MP3	pcm	19625	..\..\..\..\My Software\Firefox\Downloads\ag_intro\Thunder.MP3
+Media 630		pcm	150914	

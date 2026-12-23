@@ -1,0 +1,7 @@
+--atlas -f rgba8888 -z auto
+stages/finaldestination_pic0.png
+stages/finaldestination_back.png
+stages/finaldestination_player1.png
+stages/finaldestination_player2.png
+stages/finaldestination_player3.png
+stages/finaldestination_player4.png

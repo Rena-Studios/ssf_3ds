@@ -1,0 +1,5 @@
+--atlas -f rgba8888 -z auto
+stages/greenhills_pic00.png
+stages/greenhills_pic01.png
+stages/greenhills_pic02.png
+stages/greenhills_pic1.png

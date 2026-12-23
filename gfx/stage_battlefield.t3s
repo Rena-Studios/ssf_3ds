@@ -1,0 +1,8 @@
+--atlas -f rgba8888 -z auto
+stages/battlefield_pic0.png
+stages/battlefield_pic1.png
+stages/battlefield_back.png
+stages/battlefield_player1.png
+stages/battlefield_player2.png
+stages/battlefield_player3.png
+stages/battlefield_player4.png

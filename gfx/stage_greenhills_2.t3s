@@ -1,0 +1,6 @@
+--atlas -f rgba8888 -z auto
+stages/greenhills_back.png
+stages/greenhills_player1.png
+stages/greenhills_player2.png
+stages/greenhills_player3.png
+stages/greenhills_player4.png

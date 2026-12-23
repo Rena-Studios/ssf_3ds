@@ -1,0 +1,7 @@
+--atlas -f rgba8888 -z auto
+stages/subcon_pic4.png
+stages/subcon_back.png
+stages/subcon_player1.png
+stages/subcon_player2.png
+stages/subcon_player3.png
+stages/subcon_player4.png
